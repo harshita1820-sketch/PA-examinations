@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Faculty Information</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #f2f2f2;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            color: darkblue;
+        }
+
+        .faculty-container {
+            display: flex;
+            justify-content: center;
+            align-items: stretch;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .faculty-card {
+            background-color: white;
+            width: 220px;
+            padding: 15px;
+            text-align: center;
+            border: 1px solid gray;
+            border-radius: 10px;
+        }
+
+        .faculty-card img {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+
+        .faculty-card h2 {
+            color: darkblue;
+            font-size: 20px;
+        }
+
+        .faculty-card p {
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Our Faculties</h1>
+    <p align = "center"> Our honorable faculty members </p>
+
+    <div class="faculty-container">
+
+        <div class="faculty-card">
+            <img src="https://placehold.co/120x120" alt="Faculty 1">
+            <h2>Dr. Rahul Gautam</h2>
+            <p><b>Designation:</b> Professor</p>
+            <p><b>Department:</b> Computer Science</p>
+            <p><b>Email:</b> rahul@gmail.com</p>
+        </div>
+
+        <div class="faculty-card">
+            <img src="https://placehold.co/120x120" alt="Faculty 2">
+            <h2>Dr. Mamta Gautam </h2>
+            <p><b>Designation:</b> Associate Professor</p>
+            <p><b>Department:</b> Mathematics</p>
+            <p><b>Email:</b> Mamta@gmail.com</p>
+        </div>
+
+        <div class="faculty-card">
+            <img src="https://placehold.co/120x120" alt="Faculty 3">
+            <h2>Dr. Vikas Singh </h2>
+            <p><b>Designation:</b> Assistant Professor</p>
+            <p><b>Department:</b> Physics</p>
+            <p><b>Email:</b> Vikas@gmail.com</p>
+        </div>
+
+        <div class="faculty-card">
+            <img src="https://placehold.co/120x120" alt="Faculty 4">
+            <h2>Dr. Alok Chauhan</h2>
+            <p><b>Designation:</b> Lecturer</p>
+            <p><b>Department:</b> Chemistry</p>
+            <p><b>Email:</b> ALOK@gmail.com</p>
+        </div>
+
+    </div>
+
+</body>
+</html>
